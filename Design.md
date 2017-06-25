@@ -1,1 +1,1 @@
-![](http://imgur.com/a/fQcmI)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/fQcmI"><a href="//imgur.com/fQcmI"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
